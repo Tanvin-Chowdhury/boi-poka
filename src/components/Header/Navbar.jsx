@@ -29,7 +29,7 @@ const Navbar = () => {
             </div>
             <div className="navbar-end">
                 <a className="btn rounded-lg mr-2 bg-[#23BE0A] text-white">Sign in</a>
-                <a className="btn rounded-lg bg-[#59C6D2] text-white">Sign up</a>
+                <a className="btn rounded-lg bg-[#59C6D2] text-white hover:bg-[#3D899C]">Sign up</a>
             </div>
         </div>
     );
