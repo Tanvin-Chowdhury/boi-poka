@@ -5,6 +5,7 @@ const Navbar = () => {
     const links = <>
         <Link to='/'><li className='m-2 btn bg-white border-none'>Home</li></Link>
         <Link to='/about'><li className='m-2 btn bg-white border-none'>About</li></Link>
+        <Link to='/readList'><li className='m-2 btn bg-white border-none'>Pages To Read</li></Link>
     </>
 
     return (
